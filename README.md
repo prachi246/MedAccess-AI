@@ -10,11 +10,7 @@ limited hand mobility.
 It uses Google Gemini Vision for image understanding, a custom Python scoring
 module for independent score calculation, Firebase for authentication and
 database (Cloud Firestore), and ReportLab for PDF report generation. Uploaded
-medicine images are stored locally on the backend (not in Firebase Storage).
-
-This is an MCA-level academic project.
-
----
+medicine images are stored locally on the backend 
 
 ## Table of Contents
 
