@@ -1,0 +1,60 @@
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Firebase credentials
+backend/firebase-service-account.json
+*service-account*.json
+# Firebase's default download name is "<project>-firebase-adminsdk-<hash>.json"
+*firebase-adminsdk*.json
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Backend uploads
+backend/uploads/
+uploads/
+
+# IDE and editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build and test artifacts
+coverage/
+htmlcov/
+*.egg-info/
+.pytest_cache/
